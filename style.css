@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&display=swap');
+
+:root, :root[data-theme='light']{
+--primary-color:#e57d90;
+--primary-bg-color:#f1889b;
+--secondary-bg-color:#f99aaa;
+--border-color:#fdb4bf;
+--title-color:#ffcdd4;
+--link-color:#fcd9de;
+}
+
+:root[data-theme='dark']{
+    --primary-color: #ef007e;
+    --primary-bg-color:#ff2c97;
+    --secondary-bg-color:#ff58ae;
+    --border-color:#ff84c6;
+    --title-color:#ff80dd;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+list-style:none;
+}
+
+body{
+background-color:var(--primary-bg-color);
+}
+
+.header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:1rem 2rem;
+width:100%;
+}
+
+.brand__logo{
+width:3.5rem;
+height:3.5rem;
+}
+
+.header__nav{
+display:flex;
+}
+
+.menu{
+display:flex;
+align-items:center;
+}
+
+.menu--principal{
+gap:2rem;
+}
+
+.menu__link{
+display:flex;
+flex-direction:column;
+align-items:center;
+color:var(--title-color);
+font-family:'Bitcount Prop Single Ink';
+}
+
+.menu__icon{
+font-size:1.5rem;
+}
+
+.menu__text{
+font-size:.75rem;
+text-transform:uppercase;
+}
+
+#toggleTheme{
+font-size:1.5rem;
+color:var(--link-color);
+cursor:pointer;
+transition: ease-in-out .4s;
+}
+
+
+@media(min-width:768px){
+.menu--mobile{
+display:none;
+}
+}
